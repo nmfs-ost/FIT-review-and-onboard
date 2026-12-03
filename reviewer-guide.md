@@ -1,10 +1,10 @@
 # Reviewer Guide
 
-A guide to help reviewers in filling out the tool quality standards.
+Thank you for reviewing a software package for the FIT! Below is information for reviewers on how to complete the review.
 
 ## Review workflow
 
-Use the submission issue as the review record. The coordinator checks metadata and documentation completeness before assigning a reviewer.
+This is an open review process, so you are welcome and encourage to discuss directly with the tool author and ask any questions on the review thread. Use the submission issue as the review record. The coordinator checks metadata and documentation completeness before assigning a reviewer. Once assigned the review, please:
 
 1. Confirm that you have no conflict of interest
 2. Post `/generate-reviewer-checklist` in a new issue comment. Ask the coordinator for help if you cannot run it.
@@ -14,18 +14,6 @@ Use the submission issue as the review record. The coordinator checks metadata a
 Aim to finish within **four weeks of assignment**. This is a target, not a hard deadline; please discuss blockers or extensions in the issue. 
 
 See the [command quick reference and example review](README.md#command-quick-reference) and the [test definitions and evidence requirements](tool-author-submission-guide.md#tests).
-
-## Optional external review aids
-
-- **rOpenSci pkgcheck:** [pkgcheck](https://docs.ropensci.org/pkgcheck/) combines R-package checks, including R CMD check results, statistics, and rOpenSci-specific structure checks. It can supplement author-provided evidence, but its readiness result is not a FIT acceptance decision. Its extra system dependencies and GitHub API setup make it an optional aid rather than a required FIT step; review its setup and credential needs before use.
-- **pyOpenSci:** the [software peer-review guide](https://www.pyopensci.org/software-peer-review/) and [Python packaging guide](https://www.pyopensci.org/python-package-guide/) provide Python-focused guidance for authors and reviewers. Use them to interpret packaging, documentation, and testing evidence, not as a second mandatory checklist or an executable pass/fail checker.
-- **Process models:** [rOpenSci's review guide](https://devguide.ropensci.org/softwarereviewintro.html) and [JOSS reviewer guidelines](https://joss.readthedocs.io/en/latest/reviewer_guidelines.html) offer useful models for staged, collaborative review. FIT retains its own criteria and time targets.
-
-For now, FIT requires author-provided language-specific results and human review.
-
-## Super Intelligence (SI) use
-
-Authors must disclose SI use according to the [software development section of the draft NOAA SI Handbook](https://docs.google.com/document/d/1kR-eR7Zf19TuV4zQrmkn9EfQbD24hgz_OF81drvFR3g/edit?tab=t.0#heading=h.z4mxxom45hcx). Before FIT peer review, all SI generated code must have been human reviewed and validated, as FIT peer review is not the initial review of SI-generated code; review the author's disclosure and completed human review as part of the submitted materials, then conduct the FIT checklist review.
 
 ## Checklist item extended descriptions.
 
