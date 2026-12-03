@@ -49,7 +49,7 @@ body:
     id: citelink
     attributes:
       label: Citation
-      description: Provide the DOI link for a citation. All software on the FIT requires a DOI. This can be the DOI of a published article about the tool. If that is not available and the codebase is public, please submit the software to [Zenodo](https://zenodo.org/) to archive it and generate a DOI that can be provided here. Additonal references can be provided later in the form.
+      description: Provide the DOI link for a citation. All software on the FIT requires a DOI. This can be the DOI of a published article about the tool. If that is not available and the codebase is public, please submit the software to [Zenodo](https://zenodo.org/) to archive it and generate a DOI that can be provided here. Additional references can be provided later in the form.
       placeholder: https://doi.org/10.1016/j.fishres.2012.10.012
     validations:
       required: true

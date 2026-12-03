@@ -4,7 +4,7 @@ Thank you for reviewing a software package for the FIT! Below is information for
 
 ## Review workflow
 
-This is an open review process, so you are welcome and encourage to discuss directly with the tool author and ask any questions on the review thread. Use the submission issue as the review record. The coordinator checks metadata and documentation completeness before assigning a reviewer. Once assigned the review, please:
+This is an open review process, so you are welcome and encouraged to discuss directly with the tool author and ask any questions on the review thread. Use the submission issue as the review record. The coordinator checks metadata and documentation completeness before assigning a reviewer. Once assigned the review, please:
 
 1. Confirm that you have no conflict of interest
 2. Post `/generate-reviewer-checklist` in a new issue comment. Ask the coordinator for help if you cannot run it.
