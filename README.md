@@ -89,4 +89,4 @@ The United States Department of Commerce (DOC) GitHub project code is provided o
 
 The code and writing in this repository was augmented using GitHub Copilot. Qualified NOAA staff verified it for accuracy.
 
-In additon, SI may be used in the peer review process to generate an initial website page for the software. We are investigating other ways to use SI to improve efficiency but still provide a human review of the software. We will disclose other uses of SI as they develop.
+In addition, SI may be used in the peer review process to generate an initial website page for the software. We are investigating other ways to use SI to improve efficiency but still provide a human review of the software. We will disclose other uses of SI as they develop.

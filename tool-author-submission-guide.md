@@ -15,11 +15,6 @@ The FIT committee recognizes that some checklist items may not be widespread pra
 
 The form marks some fields as required to submit the issue and leaves others optional. An optional field can still provide evidence for a checklist item; blank fields are treated as information that was not provided, not as confirmation that the item is met. Follow the checklist requirements below as well as the field-specific instructions in the form.
 
-### Super Intelligence (SI) use
-
-If SI was used to develop the software, disclose how it was used in the submission form and follow the disclosure requirements in the relevant section of the [draft NOAA SI Handbook](https://docs.google.com/document/d/1kR-eR7Zf19TuV4zQrmkn9EfQbD24hgz_OF81drvFR3g/edit?tab=t.0#heading=h.z4mxxom45hcx). All SI-generated code must be human reviewed and validated before it enters FIT peer review, as the FIT peer reviewer is not responsible for providing its initial review.
-
-Below are descriptions and guidance on how to meet criteria on the reviewer checklist.
 
 ### Basics
 
@@ -35,9 +30,28 @@ To meet this criteria, fill out all required fields of the onboarding form and f
 
 The FIT coordinator will run the metadata against a [JSON schema](https://github.com/nmfs-ost/FIT_web_templating/blob/main/schema_model_list.json) to identify any missing information.
 
+
 #### Software maintenance plan
 
 Use the Software Maintenance Plan field to describe how the software will be maintained, including who is responsible, how bug reports or user questions will be handled, and any plans for updates or releases. If plans are still developing, describe the current approach.
+
+#### Citation Instructions
+
+To ensure users properly credit your work, provide citation instructions with a Digital Object Identifier (DOI), as requested in the form. A DOI offers a persistent link to your software or an accompanying paper.
+
+There are three primary methods for obtaining a DOI for your software:
+
+1. Academic Publication: This involves writing and publishing an academic paper. Users can then cite this publication. While it demands the most effort and time, academic publications are a recognized form of currency in scholarly environments.
+2. Software Repository (e.g., [Zenodo](https://zenodo.org/)): Depositing your software in a repository like Zenodo will generate a citable DOI for your submission. This method requires the least effort and time, but it doesn't offer users an additional resource for learning about the tool.
+3. Open Source Software Journal (e.g., [Journal of Open Source Software](https://joss.theoj.org/)): Journals such as the Journal of Open Source Software require a concise paper, allowing software authors to quickly prepare a submission. This option demands less effort than typical academic publications, though the publication timeline can still be lengthy depending on the review process.
+
+Consider archiving releasable code and data in [Zenodo](https://zenodo.org/) for persistent access and citable DOIs. Include author [ORCIDs](https://orcid.org/) in the archive metadata, a license, and links between related software and data records. Archive the release used for review, not just a moving development branch. Do not upload confidential, restricted, or third-party materials without permission.
+
+#### Super Intelligence (SI) use
+
+If SI was used to develop the software, disclose how it was used in the submission form and follow the disclosure requirements in the relevant section of the [draft NOAA SI Handbook](https://docs.google.com/document/d/1kR-eR7Zf19TuV4zQrmkn9EfQbD24hgz_OF81drvFR3g/edit?tab=t.0#heading=h.z4mxxom45hcx). All SI-generated code must be human reviewed and validated before it enters FIT peer review, as the FIT peer reviewer is not responsible for providing its initial review.
+
+Below are descriptions and guidance on how to meet criteria on the reviewer checklist.
 
 #### Links in metadata are active
 
@@ -99,18 +113,6 @@ If the software does not require user install, e.g., on a web app, no install in
 #### A Getting Started Example
 
 For first-time users, a "getting started" example is crucial for orienting them to the software. This concise example, demonstrating basic usage, should be embedded in or linked from the README.md of the source code repository, or otherwise easily discoverable. It should avoid advanced use cases.
-
-#### Citation Instructions
-
-To ensure users properly credit your work, provide citation instructions, preferably with a Digital Object Identifier (DOI), as requested in the form. A DOI offers a persistent link to your software or an accompanying paper.
-
-There are three primary methods for obtaining a DOI for your software:
-
-1. Academic Publication: This involves writing and publishing an academic paper. Users can then cite this publication. While it demands the most effort and time, academic publications are a recognized form of currency in scholarly environments.
-2. Software Repository (e.g., [Zenodo](https://zenodo.org/)): Depositing your software in a repository like Zenodo will generate a citable DOI for your submission. This method requires the least effort and time, but it doesn't offer users an additional resource for learning about the tool.
-3. Open Source Software Journal (e.g., [Journal of Open Source Software](https://joss.theoj.org/)): Journals such as the Journal of Open Source Software require a concise paper, allowing software authors to quickly prepare a submission. This option demands less effort than typical academic publications, though the publication timeline can still be lengthy depending on the review process.
-
-Consider archiving releasable code and data in [Zenodo](https://zenodo.org/) for persistent access and citable DOIs. Include author [ORCIDs](https://orcid.org/) in the archive metadata, a license, and links between related software and data records. Archive the release used for review, not just a moving development branch. Do not upload confidential, restricted, or third-party materials without permission.
 
 #### Tool Use Documentation
 
