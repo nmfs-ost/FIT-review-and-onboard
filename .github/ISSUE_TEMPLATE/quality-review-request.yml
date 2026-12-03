@@ -38,6 +38,21 @@ body:
       description: The NOAA FIT encourages source code to be available whenever possible. However, there may be some instances where it cannot be (e.g., source code contains confidential fisheries information).
     validations:
       required: true
+  - type: input
+    id: suggestedreviewers
+    attributes:
+      label: Suggest two reviewers
+      description: Suggest two potential NOAA internal reviewers for this tool.
+    validations:
+      required: false
+  - type: input
+    id: citelink
+    attributes:
+      label: Citation
+      description: Provide the DOI link for a citation. All software on the FIT requires a DOI. This can be the DOI of a published article about the tool. If that is not available and the codebase is public, please submit the software to [Zenodo](https://zenodo.org/) to archive it and generate a DOI that can be provided here. Additonal references can be provided later in the form.
+      placeholder: https://doi.org/10.1016/j.fishres.2012.10.012
+    validations:
+      required: true
     # Links to the Tool
   - type: markdown
     attributes:
@@ -146,14 +161,6 @@ body:
       label: Link to a getting started example
       description: Link to a basic example of use that the reviewer to run.
       placeholder:
-    validations:
-      required: true
-  - type: input
-    id: citelink
-    attributes:
-      label: Citation
-      description: Provide citation instructions, preferably a DOI. Consider archiving releasable code and data in [Zenodo](https://zenodo.org/) for persistent access and citable DOIs, and add authors' ORCIDs to the archive metadata. Do not upload confidential or restricted data. If including a text citation, use [APA style](https://apastyle.apa.org/style-grammar-guidelines/references/examples).
-      placeholder: https://doi.org/10.1016/j.fishres.2012.10.012
     validations:
       required: true
   - type: textarea
