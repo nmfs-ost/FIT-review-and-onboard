@@ -47,7 +47,7 @@ jobs:
             3. Keep review findings and questions in this submission issue. If detailed implementation work needs a source-repository issue, link it here so this remains the review record.
             4. Please feel free to ask the developer any questions, as this is an open review process.
 
-            See the [reviewer guide](https://github.com/nmfs-ost/FIT-test-quality-checks/blob/main/reviewer-guide.md) for test definitions, safe testing guidance, and optional review aids.
+            See the [reviewer guide](https://github.com/nmfs-ost/FIT-test-quality-checks/blob/main/reviewer-guide.md) for additional information.
 
             `:
             'Please provide the GitHub username of the reviewer after the command, e.g., \`/generate-reviewer-instructions @github-name\`.';
