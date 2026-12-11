@@ -54,7 +54,7 @@ jobs:
             - [ ] [Code coverage](https://www.atlassian.com/continuous-delivery/software-testing/code-coverage) is acceptable (\>40% line coverage).
             - [ ] Sample data provided to validate functionality.
 
-            ### Sound practices (not mandatory)
+            ## Sound practices (not mandatory)
 
             - [ ] A unit testing framework (e.g., testthat, googletest, unittest) is used that allows running tests with a single command.
             - [ ] Regression tests check that changes do not reintroduce bugs or unexpectedly change established results.
